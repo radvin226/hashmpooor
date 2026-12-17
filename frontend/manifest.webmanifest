@@ -1,0 +1,10 @@
+{
+  "name": "هاشم پور رسان | HASHEM POUR RASAN",
+  "short_name": "هاشم پور رسان",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030914",
+  "theme_color": "#030914",
+  "orientation": "any",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

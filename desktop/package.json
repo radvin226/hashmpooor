@@ -1,0 +1,13 @@
+{
+  "name": "hashempour-rasan-desktop",
+  "version": "2.2.0",
+  "private": true,
+  "description": "HASHEM POUR RASAN desktop shell",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^35.0.0"
+  }
+}
